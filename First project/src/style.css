@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+    height: 100vh;
+}
+header {
+    height: 20vh;
+    background-color: rgb(227, 225, 203);
+}
+section {
+    display: flex;
+    height: 80vh;
+}
+aside {
+    background-color: lightblue;
+    width: 20%;
+}
+#about {
+    background-color: rgb(243, 247, 184);
+    width: 60%;
+    display: flex;
+}
+
+#card {
+    width: 250px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(224, 224, 224);
+    border-radius: 20px;
+    overflow: hidden;
+    justify-content: space-between;
+    padding: 10px;
+    box-sizing: border-box;
+    scale: 0.87;
+}
+
+#card > img {
+    width: 70%;
+    border-radius: 20px;
+}
+
